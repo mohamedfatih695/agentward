@@ -1,0 +1,16 @@
+# AgentWard snapshots and state
+.agentward/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
